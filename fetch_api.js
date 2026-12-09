@@ -31,7 +31,7 @@ async function getBook(id) {
     const response = await fetch(`https://matthew-dean-brown.github.io/lifechoices_api/books/${999}`);
 
     if (!response.ok) {
-      throw new Error(`HTTP error think again!  status: ${response.status} ${response.statusText}`);
+      throw new Error(`HTTP error think again! status: ${response.status} ${response.statusText}`);
     }
 
     const book = await response.json();
@@ -43,18 +43,6 @@ async function getBook(id) {
 }
 
 getBook(999);
-
-// fetch("https://matthew-dean-brown.github.io/lifechoices_api")
-//   .then(response => {
-//     if (!response.ok) {
-//       throw new Error("Failed to fetch book");
-//     }
-//     return res.json();
-//   })
-//   .then(data => console.log(data))
-//   .catch(error => console.error("failed to fetch book", error));
-//   console.log(response.ok)
-
 // TODO: Wrap your requests in try...catch and log a friendly error message
 
 // TODO: Fetch the authors and the members at the same time using Promise.all()
